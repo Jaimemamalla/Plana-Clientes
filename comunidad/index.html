@@ -3210,65 +3210,6 @@ footer {
   line-height: 1.45;
 }
 
-.tkband {
-  background: var(--tinta);
-  overflow: hidden;
-  padding: 20px 0;
-  position: relative;
-  z-index: 2;
-}
-
-.tkband.sol {
-  background: var(--sol);
-}
-
-.tkband .row {
-  display: flex;
-  width: max-content;
-  animation: tkroll 34s linear infinite;
-}
-
-.tkband em {
-  font-style: normal;
-  font-family: var(--ff-head);
-  font-weight: 700;
-  font-size: clamp(21px,2.5vw,38px);
-  letter-spacing: -.025em;
-  color: #fff;
-  display: flex;
-  align-items: center;
-  gap: 44px;
-  white-space: nowrap;
-  padding-right: 44px;
-}
-
-.tkband.sol em {
-  color: var(--tinta);
-}
-
-.tkband em::after {
-  content: "";
-  width: 60px;
-  height: 6px;
-  border-radius: 3px;
-  background: var(--sol);
-  flex: none;
-}
-
-.tkband.sol em::after {
-  background: var(--tinta);
-}
-
-.tkband:hover .row {
-  animation-play-state: paused;
-}
-
-@keyframes tkroll {
-  to {
-    transform: translateX(-50%);
-  }
-}
-
 /* packs apilados al deslizar */
 
 @media(min-width:1000px) {
@@ -3421,9 +3362,6 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   .kin .w i {
     transform: none;
-  }
-  .tkband .row {
-    animation: none;
   }
   .reveal {
     filter: none;
@@ -4478,7 +4416,6 @@ onScroll();
 </script>
 
 <script src="js/anime.iife.min.js"></script>
-<script src="js/tickers.js"></script>
 <script src="js/hero-candidatura.js"></script>
 </body>
 </html>

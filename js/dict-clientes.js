@@ -262,16 +262,6 @@ window.PLANA_I18N = {
     description: 'The first Spanish flat-rate recruitment platform. No fees. No surprises. Packs at a fixed, public price, not a percentage of the salary. The fee is dead.'
   },
 
-  tickers: [
-    {
-      es: ['el fee ha muerto', 'sin fees', 'sin sorpresas', 'precio fijo y público', 'be smart, be plana'],
-      en: ['the fee is dead', 'no fees', 'no surprises', 'fixed public pricing', 'be smart, be plana']
-    },
-    {
-      es: ['pagas por el trabajo', 'no por el sueldo', 'la transparencia es el producto'],
-      en: ['you pay for the work', 'not for the salary', 'transparency is the product']
-    }
-  ],
 
   dock: {
     es: ['Desde 1.500 € por posición', 'Sin fees. Sin sorpresas.', 'Ver precios'],

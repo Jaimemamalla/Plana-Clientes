@@ -16,7 +16,6 @@
   var HEADS   = D.heads || {};
   var ATTRS   = D.attrs || {};
   var META    = D.meta || {};
-  var TICKERS = D.tickers || [];
   var DOCK    = D.dock || null;
 
   var ES_META = {
@@ -84,15 +83,7 @@
       desc.content = en ? META.description : ES_META.description;
     }
 
-    /* las bandas y el dock los crea el JS, así que se reescriben aquí */
-    var bands = document.querySelectorAll('.tkband .row');
-    TICKERS.forEach(function (pair, i) {
-      var row = bands[i];
-      if (!row) return;
-      var list = en ? pair.en : pair.es;
-      var html = list.map(function (f) { return '<em>' + f + '</em>'; }).join('');
-      row.innerHTML = html + html;
-    });
+    /* el dock lo crea el JS, así que se reescribe aquí */
 
     var dock = document.getElementById('dock');
     if (dock && DOCK) {

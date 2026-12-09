@@ -1443,8 +1443,8 @@ input[type=range]::-moz-range-thumb {
 /* ============ PLANAX ============ */
 
 #planax {
-  background: var(--tinta);
-  color: #fff;
+  background: var(--nube);
+  color: var(--tinta);
   overflow: hidden;
   position: relative;
 }
@@ -1465,7 +1465,7 @@ input[type=range]::-moz-range-thumb {
 .px-bg .grid {
   position: absolute;
   inset: -2px;
-  background-image: linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
+  background-image: linear-gradient(rgba(16,36,58,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(16,36,58,.055) 1px,transparent 1px);
   background-size: 44px 44px;
   mask-image: radial-gradient(ellipse 80% 70% at 50% 30%,#000 30%,transparent 80%);
   -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 30%,#000 30%,transparent 80%);
@@ -1480,7 +1480,7 @@ input[type=range]::-moz-range-thumb {
 .px-bg .glow.y {
   width: 520px;
   height: 520px;
-  background: rgba(255,215,94,.14);
+  background: rgba(255,215,94,.40);
   top: -120px;
   left: 50%;
   transform: translateX(-50%);
@@ -1489,17 +1489,17 @@ input[type=range]::-moz-range-thumb {
 .px-bg .glow.c {
   width: 460px;
   height: 460px;
-  background: rgba(79,179,232,.22);
+  background: rgba(79,179,232,.24);
   bottom: -200px;
   right: -120px;
 }
 
 #planax .eyebrow {
-  color: var(--sol);
+  color: #2E89C4;
 }
 
 #planax h2 {
-  color: #fff;
+  color: var(--tinta);
 }
 
 .px-head {
@@ -1512,9 +1512,9 @@ input[type=range]::-moz-range-thumb {
   display: inline-flex;
   align-items: center;
   gap: 9px;
-  background: rgba(255,215,94,.1);
-  border: 1px solid rgba(255,215,94,.32);
-  color: var(--sol);
+  background: rgba(255,215,94,.28);
+  border: 1px solid rgba(243,197,58,.55);
+  color: var(--tinta);
   font-family: var(--ff-head);
   font-weight: 600;
   font-size: .82rem;
@@ -1550,12 +1550,17 @@ input[type=range]::-moz-range-thumb {
   letter-spacing: -0.04em;
 }
 
-.px-head h2 .y {
-  color: var(--sol);
+/* Sobre fondo claro el amarillo no se lee como texto (1,4:1): la palabra va
+   en tinta con la barra amarilla debajo, como en el hero. */
+.px-head h2 .y,
+.px-side .anchor .y {
+  color: var(--tinta);
+  background-image: linear-gradient(to top,var(--sol) .16em,transparent .16em);
+  padding: 0 .06em;
 }
 
 .px-head p {
-  color: rgba(255,255,255,.72);
+  color: var(--tinta-80);
   font-size: clamp(1.05rem,2vw,1.25rem);
   margin-top: 18px;
 }
@@ -1569,12 +1574,11 @@ input[type=range]::-moz-range-thumb {
 }
 
 .panel {
-  background: linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.03));
-  border: 1px solid rgba(255,255,255,.14);
+  background: #fff;
+  border: 1px solid var(--line);
   border-radius: 22px;
   padding: 24px;
-  box-shadow: 0 40px 80px -30px rgba(0,0,0,.6);
-  backdrop-filter: blur(6px);
+  box-shadow: var(--card-shadow-lg);
   position: relative;
   overflow: hidden;
 }
@@ -1585,7 +1589,7 @@ input[type=range]::-moz-range-thumb {
   justify-content: space-between;
   gap: 12px;
   padding-bottom: 18px;
-  border-bottom: 1px solid rgba(255,255,255,.1);
+  border-bottom: 1px solid var(--line);
 }
 
 .panel-top .role {
@@ -1597,7 +1601,7 @@ input[type=range]::-moz-range-thumb {
 
 .panel-top .loc {
   font-size: .82rem;
-  color: rgba(255,255,255,.5);
+  color: var(--bruma);
 }
 
 .panel-top .status {
@@ -1606,8 +1610,8 @@ input[type=range]::-moz-range-thumb {
   gap: 7px;
   font-size: .78rem;
   font-weight: 600;
-  color: #6FE0A8;
-  background: rgba(111,224,168,.12);
+  color: #1C7A54;
+  background: rgba(28,122,84,.12);
   padding: 6px 12px;
   border-radius: 100px;
 }
@@ -1616,7 +1620,7 @@ input[type=range]::-moz-range-thumb {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #6FE0A8;
+  background: #1C7A54;
   animation: live 1.8s ease-out infinite;
 }
 
@@ -1628,8 +1632,8 @@ input[type=range]::-moz-range-thumb {
 }
 
 .pipe {
-  background: rgba(255,255,255,.04);
-  border: 1px solid rgba(255,255,255,.08);
+  background: var(--nube);
+  border: 1px solid var(--line);
   border-radius: 14px;
   padding: 16px 14px;
 }
@@ -1643,19 +1647,19 @@ input[type=range]::-moz-range-thumb {
 }
 
 .pipe.f .num {
-  color: var(--sol);
+  color: var(--tinta);
 }
 
 .pipe .lbl {
   font-size: .76rem;
-  color: rgba(255,255,255,.55);
+  color: var(--bruma);
   margin-top: 6px;
 }
 
 .pipe .bar {
   height: 4px;
   border-radius: 3px;
-  background: rgba(255,255,255,.1);
+  background: rgba(16,36,58,.10);
   margin-top: 12px;
   overflow: hidden;
 }
@@ -1681,7 +1685,7 @@ input[type=range]::-moz-range-thumb {
   z-index: 3;
   pointer-events: none;
   opacity: 0;
-  background: linear-gradient(90deg,transparent,rgba(255,215,94,.16),rgba(255,255,255,.10),transparent);
+  background: linear-gradient(90deg,transparent,rgba(255,215,94,.34),rgba(79,179,232,.12),transparent);
 }
 
 .panel-pulse {
@@ -1706,7 +1710,7 @@ input[type=range]::-moz-range-thumb {
 
 .panel-pulse .pb {
   fill: none;
-  stroke: rgba(255,255,255,.1);
+  stroke: rgba(16,36,58,.12);
   stroke-width: 1.5;
 }
 
@@ -1740,11 +1744,11 @@ input[type=range]::-moz-range-thumb {
 .chip-i b {
   font-family: var(--ff-head);
   font-weight: 700;
-  color: #fff;
+  color: var(--tinta);
 }
 
 .chip-i span {
-  color: rgba(255,255,255,.6);
+  color: var(--bruma);
 }
 
 .panel-cands {
@@ -1757,8 +1761,8 @@ input[type=range]::-moz-range-thumb {
   display: flex;
   align-items: center;
   gap: 13px;
-  background: rgba(255,255,255,.03);
-  border: 1px solid rgba(255,255,255,.07);
+  background: var(--nube);
+  border: 1px solid var(--line);
   border-radius: 12px;
   padding: 11px 14px;
 }
@@ -1789,14 +1793,14 @@ input[type=range]::-moz-range-thumb {
 
 .cand .nm .t {
   font-size: .76rem;
-  color: rgba(255,255,255,.5);
+  color: var(--bruma);
 }
 
 .cand .score {
   font-family: var(--ff-head);
   font-weight: 700;
   font-size: 1.05rem;
-  color: var(--sol);
+  color: var(--tinta);
 }
 
 .px-side .anchor {
@@ -1805,11 +1809,7 @@ input[type=range]::-moz-range-thumb {
   font-size: clamp(1.5rem,2.6vw,2rem);
   line-height: 1.25;
   letter-spacing: -0.025em;
-  color: #fff;
-}
-
-.px-side .anchor .y {
-  color: var(--sol);
+  color: var(--tinta);
 }
 
 .px-side .hl {
@@ -1824,19 +1824,19 @@ input[type=range]::-moz-range-thumb {
   font-size: 2.4rem;
   letter-spacing: -0.03em;
   line-height: 1;
-  color: var(--sol);
+  color: var(--tinta);
 }
 
 .px-side .hl .k {
   font-size: .84rem;
-  color: rgba(255,255,255,.6);
+  color: var(--bruma);
   margin-top: 4px;
   max-width: 16ch;
 }
 
 .px-side .hldiv {
   width: 1px;
-  background: rgba(255,255,255,.14);
+  background: var(--line);
 }
 
 .planax-feats {
@@ -1847,8 +1847,9 @@ input[type=range]::-moz-range-thumb {
 
 .pf {
   position: relative;
-  background: rgba(255,255,255,.04);
-  border: 1px solid rgba(255,255,255,.1);
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: var(--card-shadow);
   border-radius: var(--r);
   padding: 26px 24px;
   transition: border-color .3s, background .3s, transform .3s;
@@ -1868,8 +1869,8 @@ input[type=range]::-moz-range-thumb {
 }
 
 .pf:hover {
-  border-color: rgba(255,215,94,.45);
-  background: rgba(255,255,255,.07);
+  border-color: rgba(243,197,58,.75);
+  box-shadow: var(--card-shadow-lg);
   transform: translateY(-4px);
 }
 
@@ -1881,22 +1882,28 @@ input[type=range]::-moz-range-thumb {
   width: 46px;
   height: 46px;
   border-radius: 13px;
-  background: rgba(255,215,94,.14);
-  border: 1px solid rgba(255,215,94,.2);
+  background: rgba(255,215,94,.30);
+  border: 1px solid rgba(243,197,58,.45);
   display: flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 18px;
 }
 
+/* Los iconos llevan el trazo amarillo escrito en el propio SVG, y sobre la
+   pastilla amarilla clara desaparecían. El CSS pisa ese atributo. */
+.pf-ico svg [stroke] {
+  stroke: var(--tinta);
+}
+
 .pf h3 {
-  color: #fff;
+  color: var(--tinta);
   font-size: 1.18rem;
   margin-bottom: 8px;
 }
 
 .pf p {
-  color: rgba(255,255,255,.68);
+  color: var(--tinta-80);
   font-size: .97rem;
   line-height: 1.5;
 }
@@ -2817,55 +2824,6 @@ footer {
   font-size: .92rem;
 }
 
-.tkband {
-  background: var(--tinta);
-  overflow: hidden;
-  padding: 20px 0;
-  position: relative;
-  z-index: 2;
-}
-
-.tkband.sol {
-  background: var(--sol);
-}
-
-.tkband .row {
-  display: flex;
-  width: max-content;
-}
-
-.tkband em {
-  font-style: normal;
-  font-family: var(--ff-head);
-  font-weight: 700;
-  font-size: clamp(21px,2.5vw,38px);
-  letter-spacing: -.025em;
-  color: #fff;
-  display: flex;
-  align-items: center;
-  gap: 44px;
-  white-space: nowrap;
-  padding-right: 44px;
-}
-
-.tkband.sol em {
-  color: var(--tinta);
-}
-
-.tkband em::after {
-  content: "";
-  width: 60px;
-  height: 6px;
-  border-radius: 3px;
-  background: var(--sol);
-  flex: none;
-}
-
-.tkband.sol em::after {
-  background: var(--tinta);
-}
-
-
 .pack,
 .step,
 .tier {
@@ -3033,16 +2991,17 @@ footer {
   stroke-linejoin: round;
 }
 
+/* En claro el amarillo casi no se ve: la línea del borde pasa a azul. */
 .edgepulse .base {
-  stroke: var(--sol);
+  stroke: var(--cielo);
   stroke-width: 3;
-  opacity: .22;
+  opacity: .30;
 }
 
 .edgepulse .glow {
-  stroke: var(--sol);
+  stroke: var(--cielo);
   stroke-width: 4;
-  filter: drop-shadow(0 0 6px rgba(255,215,94,.75));
+  filter: drop-shadow(0 0 6px rgba(79,179,232,.75));
 }
 
 .edgepulse .dot {
@@ -3340,9 +3299,9 @@ footer {
         <h3>Informes automáticos</h3>
         <p>Resumen semanal del proceso generado solo. Te llega hecho, no lo pides.</p>
       </article>
-      <article class="pf reveal d3" style="display:flex;flex-direction:column;justify-content:center;background:rgba(255,215,94,.1);border-color:rgba(255,215,94,.35)">
+      <article class="pf reveal d3" style="display:flex;flex-direction:column;justify-content:center;background:rgba(255,215,94,.22);border-color:rgba(243,197,58,.5)">
         <h3 style="font-size:1.3rem;margin-bottom:6px">IA para la velocidad.</h3>
-        <p style="color:rgba(255,255,255,.82)">Personas para acertar. Esa es toda la magia.</p>
+        <p style="color:var(--tinta-80)">Personas para acertar. Esa es toda la magia.</p>
       </article>
     </div>
   </div>
@@ -4274,7 +4233,6 @@ onScroll();
 <script src="js/hero-flatline.js"></script>
 <script src="js/motor-wave.js"></script>
 <script src="js/edge-pulse.js"></script>
-<script src="js/tickers.js"></script>
 <script src="js/planax-live.js"></script>
 
 <script>

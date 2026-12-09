@@ -167,16 +167,6 @@ window.PLANA_I18N = {
   },
 
   /* el orden importa: i18n empareja por indice con las bandas del DOM */
-  tickers: [
-    {
-      es: ['un cv', 'todas las vacantes que encajen', 'sin apuntarte a cada oferta', 'be smart, be plana'],
-      en: ['one cv', 'every role that fits', 'without applying to every listing', 'be smart, be plana']
-    },
-    {
-      es: ['aquí nadie se queda sin respuesta', 'feedback siempre', 'rango salarial en todas las ofertas', 'be smart, be plana'],
-      en: ['nobody goes without an answer', 'feedback always', 'a salary range on every listing', 'be smart, be plana']
-    }
-  ],
 
   dock: {
     es: ['Un CV. Todas las vacantes que encajen.', 'Feedback siempre.', 'Únete'],
