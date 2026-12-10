@@ -2324,6 +2324,15 @@ input[type=range]::-moz-range-thumb {
   animation: floatGlowY 16s ease-in-out infinite;
 }
 
+/* Cuando planax-mancha.js toma el mando, el halo sigue al ratón y el vaivén
+   sobra: una animación CSS gana al transform que pone el JS, así que hay que
+   apagarla. Sin ese archivo, en móvil o con "menos movimiento", la clase no se
+   pone y se queda el vaivén de siempre. */
+.px-bg .glow.y.sigue {
+  animation: none;
+  will-change: transform;
+}
+
 .px-bg .glow.c {
   animation: floatGlowC 21s ease-in-out infinite;
 }
@@ -4234,6 +4243,7 @@ onScroll();
 <script src="js/motor-wave.js"></script>
 <script src="js/edge-pulse.js"></script>
 <script src="js/planax-live.js"></script>
+<script src="js/planax-mancha.js"></script>
 
 <script>
 /* El logo siempre devuelve al principio de la página. No basta con el ancla:
